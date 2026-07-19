@@ -92,3 +92,10 @@ Allowed operations:
 - Generator `scripts/generate_practice_bank.py` extracts Q&amp;A from lecture HTML → `site/js/practice-question-bank.js` (~2183 items across 8 topics).
 - Progress saved in browser `localStorage`. SAQs are self-marked against model answers.
 - Files touched: `site/practice.html`, `site/js/practice.js`, `site/js/practice-question-bank.js`, `site/css/styles.css`, `scripts/generate_practice_bank.py`, `wiki/log.md`.
+
+## [2026-07-19] meta | Publish site to GitHub Pages (1a-BRS)
+
+- Initialized git, linked remote `https://github.com/ujaanb/1a-BRS.git`, pushed `main`.
+- Added Pages workflow deploying `site/` (same pattern as 1b-BRS); `raw/` stays local via `.gitignore`.
+- Public site: `https://ujaanb.github.io/1a-BRS/`.
+- Files touched: `.github/workflows/pages.yml`, `.gitignore`, `wiki/log.md`.
